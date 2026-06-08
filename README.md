@@ -1,4 +1,4 @@
-# 🚀 Go (Golang) — Zero to Pro Backend Developer
+#  Go (Golang) — Zero to Pro Backend Developer
 
 > A complete, beginner-friendly roadmap. Start at the very top with zero knowledge.
 > Finish able to build and ship real production backend APIs.
@@ -7,7 +7,7 @@
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 1. [Why Go for Backend](#1-why-go-for-backend)
 2. [Setup & Your First Program](#2-setup--your-first-program)
